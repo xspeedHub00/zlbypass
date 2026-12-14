@@ -11431,4 +11431,4 @@ task.spawn(function()
         showNotification("⚠️ Error", "WebSocket no disponible. Actualiza tu executor.", 5, true)
     end
 end)
-loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/7c07dd3e27405a98a99c1c984c58f586.lua"))()
+
